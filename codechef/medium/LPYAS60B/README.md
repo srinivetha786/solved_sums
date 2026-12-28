@@ -37,9 +37,9 @@ Average score = (95 + 80.5 + 58.5) / 3 = 78.0
 ## Solution
 
 **Language:** Python  
-**Runtime:** 0.02 s  
+**Runtime:** 0.01 s  
 **Memory:** N/A  
-**Submitted:** 2026-12-28T15:34:11.502Z  
+**Submitted:** 2026-12-28T15:35:53.053Z  
 
 ```py
 # cook your dish here
