@@ -55,9 +55,9 @@ Write a program which does the following
 ## Solution
 
 **Language:** Python  
-**Runtime:** 0.00 s  
+**Runtime:** 0.01 s  
 **Memory:** N/A  
-**Submitted:** 2026-12-30T17:25:40.553Z  
+**Submitted:** 2026-12-30T17:38:38.729Z  
 
 ```py
 # Replace __ in print statement to print (number - 1)
