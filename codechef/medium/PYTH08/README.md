@@ -29,13 +29,13 @@ Note how the numbers are space separated.
 **Language:** Python  
 **Runtime:** 0.01 s  
 **Memory:** N/A  
-**Submitted:** 2026-12-30T16:17:31.687Z  
+**Submitted:** 2026-12-30T16:17:43.592Z  
 
 ```py
 # Update the '_' in the code below to provide the following output
 # 7 3
 
-print(3 + 4, 2 + 1)
+print(3 + 4,2 + 1)
 ```
 
 ---
